@@ -12,3 +12,4 @@ If you have the package manager installed, you can install pnpm using the follow
 brew install pnpm
 ```
 
+![Captura de Pantalla 2024-06-14 a las 18 08 13](https://github.com/enchufin/Next-firstProject/assets/6702744/acaadaa6-09e5-4918-bb42-66e58ee9670d)
