@@ -20,3 +20,7 @@ brew install pnpm
 Al configurar el ppr incremental en el nextconfig.js en local funcionaba sin problemas pero a la hora de deployar en Vercel causaba error por lo que lo he comentado por el momento
 
 [Error: ENOENT: no such file or directory, open '/vercel/path0/.next/server/app/index.rsc](https://github.com/orgs/vercel/discussions/6981)
+
+
+## Capítulo 11 | Paginación 
+pendiente repasar el render del componente Paginacion
